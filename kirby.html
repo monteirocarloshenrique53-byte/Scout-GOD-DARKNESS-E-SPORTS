@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirby (SUP) — Scout GOD</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="GOD Logo.png">
+</head>
+<body>
+  <header class="topbar">
+    <img class="logo" src="GOD Logo.png" alt="GOD">
+    <div class="title"><small>Scout · Liga Galáctica</small><h1>GOD DARKNESS E-SPORTS</h1></div>
+    <nav>
+      <a href="index.html">Visão Geral</a>
+      <a href="kenai.html">TOP · Kenai</a>
+      <a href="muzan.html">JG · Muzan</a>
+      <a href="rossi.html">MID · Rossi</a>
+      <a href="zeyfrom.html">ADC · Zeyfrom</a>
+      <a href="kirby.html" class="active">SUP · Kirby</a>
+      <a href="liga.html">Liga Galáctica</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head" id="page-head"></section>
+    <div class="stat-row" id="stat-row"></div>
+
+    <div class="card" style="margin-bottom:22px;">
+      <h3>Champion Pool — Top 10 Ranqueados (SoloQ)</h3>
+      <div style="overflow-x:auto;"><table class="pool" id="pool"></table></div>
+    </div>
+
+    <div class="grid grid-2" style="margin-bottom:22px;">
+      <div class="card"><h3>Campeões Recentes</h3><div id="recent"></div></div>
+      <div class="card"><h3>Histórico de Ranks</h3><div id="history"></div></div>
+    </div>
+
+    <div class="card" style="margin-bottom:22px;">
+      <h3>Histórico Detalhado — Últimas 100 Partidas Ranked (Riot API)</h3>
+      <div class="filter-bar" id="matches-filters"></div>
+      <div class="matches-summary" id="matches-summary"></div>
+      <div class="match-list" id="matches">Carregando...</div>
+    </div>
+
+    <div class="foot">Pool: OP.GG MCP · Match History: Riot API (queue 420) · Ícones: Data Dragon 16.11.1</div>
+  </main>
+
+  <script src="assets/data.js"></script>
+  <script src="data/matches_kirby.js"></script>
+  <script src="assets/render.js"></script>
+  <script>renderPlayer("kirby"); renderMatches("kirby");</script>
+</body>
+</html>

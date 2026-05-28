@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scout · GOD DARKNESS — Liga Galáctica</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="GOD Logo.png">
+</head>
+<body>
+  <header class="topbar">
+    <img class="logo" src="GOD Logo.png" alt="GOD">
+    <div class="title">
+      <small>Scout · Liga Galáctica</small>
+      <h1>GOD DARKNESS E-SPORTS</h1>
+    </div>
+    <nav>
+      <a href="index.html" class="active">Visão Geral</a>
+      <a href="kenai.html">TOP · Kenai</a>
+      <a href="muzan.html">JG · Muzan</a>
+      <a href="rossi.html">MID · Rossi</a>
+      <a href="zeyfrom.html">ADC · Zeyfrom</a>
+      <a href="kirby.html">SUP · Kirby</a>
+      <a href="liga.html">Liga Galáctica</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <img src="GOD Logo.png" class="avatar" style="background:#000; padding:6px; object-fit:contain;" alt="GOD">
+      <div class="who">
+        <h2>GOD DARKNESS E-SPORTS</h2>
+        <div class="role">SCOUT REPORT</div>
+        <div style="margin-top:8px; color:var(--text-2); font-size:13px;">Liga Galáctica · Coletado em 2026-05-28</div>
+      </div>
+      <div class="meta-row">
+        <div class="meta"><div class="v" style="font-size:14px;">OP.GG MCP</div><div class="l">Fonte Pool</div></div>
+        <div class="meta"><div class="v" style="font-size:14px;">Riot API</div><div class="l">Match Hist.</div></div>
+        <div class="meta"><div class="v" style="font-size:14px;">SoloQ BR</div><div class="l">Queue 420</div></div>
+      </div>
+    </section>
+
+    <div class="card" style="margin-bottom:24px;">
+      <h3>Roster — GOD DARKNESS E-SPORTS</h3>
+      <div class="team-grid" id="team-grid"></div>
+    </div>
+
+    <div class="card">
+      <h3>Comparativo do Time (SoloQ)</h3>
+      <div style="overflow-x:auto;">
+        <table class="pool" id="compare-table"></table>
+      </div>
+    </div>
+
+    <div class="foot">
+      Dashboard gerado para <strong>GOD DARKNESS E-SPORTS</strong> · Pool: OP.GG MCP · Match History: Riot API · Ícones: Data Dragon 16.11.1
+    </div>
+  </main>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/render.js"></script>
+  <script>renderIndex();</script>
+</body>
+</html>
